@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "UYAP Bilirkişi Document Organizer",
+  "version": "1.0.1",
+  "description": "Open-source, 100% local extension that organizes and downloads UYAP Bilirkişi Evrak documents into categorized folders.",
+  "permissions": [
+    "activeTab",
+    "downloads",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://*.uyap.gov.tr/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "UYAP Bilirkişi Document Organizer"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.uyap.gov.tr/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

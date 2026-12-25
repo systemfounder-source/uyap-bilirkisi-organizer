@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>UYAP Bilirkişi Document Organizer</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="header">
+    <h1>UYAP Bilirkişi Organizer</h1>
+    <p class="subtitle">100% Local &bull; Open Source &bull; Zero Telemetry</p>
+  </div>
+
+  <!-- One-time Terms of Use Gate -->
+  <section id="termsView" class="card hidden">
+    <h2>Terms of Use &amp; Disclaimer</h2>
+    <div class="terms-box">
+      <p><strong>Independent Productivity Tool:</strong> This open-source extension is not affiliated with, endorsed by, or maintained by T.C. Adalet Bakanlığı or UYAP.</p>
+      <p><strong>Local-Only Execution:</strong> All actions run strictly inside your browser session. No documents, case numbers, or metadata leave your device.</p>
+      <p><strong>Use At Your Own Risk:</strong> Provided &ldquo;AS IS&rdquo; without warranty of any kind. Users are solely responsible for verifying downloaded files, complying with KVKK (Law No. 6698), judicial confidentiality rules, and UYAP portal terms.</p>
+    </div>
+    <label class="checkbox-row">
+      <input type="checkbox" id="acceptTermsChk" />
+      <span>I have read and accept the Terms of Use.</span>
+    </label>
+    <button id="acceptTermsBtn" class="btn primary" disabled>Accept &amp; Continue</button>
+  </section>
+
+  <!-- Main Control View -->
+  <section id="mainView" class="card hidden">
+    <div class="field">
+      <label for="casePrefix">Local Folder Label (No Sensitive IDs Recommended)</label>
+      <input type="text" id="casePrefix" placeholder="e.g. Case_A_2026" value="UYAP_Case" />
+    </div>
+
+    <div class="field">
+      <label for="delayMs">Delay Between Downloads (ms)</label>
+      <input type="number" id="delayMs" min="500" max="10000" step="100" value="1200" />
+    </div>
+
+    <div class="actions">
+      <button id="startBtn" class="btn primary">Start Organizing &amp; Download</button>
+      <button id="stopBtn" class="btn secondary hidden">Stop</button>
+    </div>
+
+    <div id="statusBox" class="status-box">
+      Ready. Open <strong>Dosya Görüntüleme &rarr; Evrak</strong> in UYAP, then click Start.
+    </div>
+
+    <div class="footer-note">
+      Prepared by &ldquo;The Architect&rdquo; using an LLM (Gemini). MIT License.
+    </div>
+  </section>
+
+  <script src="popup.js"></script>
+</body>
+</html>

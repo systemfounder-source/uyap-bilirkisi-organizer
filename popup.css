@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 340px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #0b1628;
+  color: #f4f7fb;
+  padding: 14px;
+}
+
+.header {
+  border-bottom: 1px solid #1f3354;
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+}
+
+.header h1 {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  color: #ffffff;
+}
+
+.subtitle {
+  font-size: 11px;
+  color: #93a8c7;
+  margin-top: 2px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+h2 {
+  font-size: 13px;
+  color: #ffffff;
+}
+
+.terms-box {
+  background: #10203a;
+  border: 1px solid #243b61;
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 11px;
+  line-height: 1.45;
+  color: #d6e2f5;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.terms-box p + p {
+  margin-top: 6px;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11.5px;
+  color: #e4ecf8;
+  cursor: pointer;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.field label {
+  font-size: 11px;
+  color: #b7c8e0;
+}
+
+.field input {
+  background: #10203a;
+  border: 1px solid #28426b;
+  border-radius: 5px;
+  color: #ffffff;
+  padding: 7px 9px;
+  font-size: 12px;
+}
+
+.field input:focus {
+  outline: none;
+  border-color: #4c82d9;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  flex: 1;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: #2f6fde;
+  color: #ffffff;
+}
+
+.btn.primary:disabled {
+  background: #2b3f5e;
+  color: #7d92b0;
+  cursor: not-allowed;
+}
+
+.btn.secondary {
+  background: #8f2d3b;
+  color: #ffffff;
+}
+
+.status-box {
+  background: #10203a;
+  border: 1px solid #243b61;
+  border-radius: 5px;
+  padding: 8px 10px;
+  font-size: 11px;
+  color: #d6e2f5;
+  line-height: 1.4;
+}
+
+.footer-note {
+  font-size: 10px;
+  color: #7e95b5;
+  text-align: center;
+  margin-top: 2px;
+}
