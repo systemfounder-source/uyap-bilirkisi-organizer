@@ -29,9 +29,9 @@ chrome.runtime.onMessage.addListener((msg, sender, sendResponse) => {
 });
 
 chrome.downloads.onDeterminingFilename.addListener((item, suggest) => {
-  // Only intercept downloads while a queued item is waiting (within 15 seconds)
+  // Only intercept downloads while a queued item is waiting (within 30 seconds)
   const now = Date.now();
-  while (downloadQueue.length > 0 && now - downloadQueue[0].timestamp > 15000) {
+  while (downloadQueue.length > 0 && now - downloadQueue[0].timestamp > 30000) {
     downloadQueue.shift();
   }
 
